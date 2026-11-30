@@ -3,11 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Jianan Cui is a Ph.D. student at Kyushu Institute of Technology, researching underwater robotics, AUV navigation, and multi-sensor fusion.">
+  <meta name="description" content="Jianan Cui is a Ph.D. student at Kyushu Institute of Technology working on AUV navigation, underwater stereo vision, sensor fusion, and embedded fault diagnosis.">
   <meta name="theme-color" content="#163b4a">
   <title>Jianan Cui | Underwater Robotics</title>
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
-  <link rel="stylesheet" href="style.css?v=20261024-bird">
+  <link rel="stylesheet" href="style.css?v=20261130-cv">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -15,10 +15,12 @@
     <nav class="navigation" aria-label="Main navigation">
       <a class="site-name" href="#home">Jianan Cui</a>
       <div class="nav-links">
-        <a href="#about">About Me</a>
+        <a href="#about">About</a>
         <a href="#research">Research</a>
         <a href="#publications">Publications</a>
-        <a href="https://blog.elegantwolf.org/">Blog <span aria-hidden="true">↗</span></a>
+        <a href="#background">Background</a>
+        <a href="files/jianan-cui-cv.pdf">CV</a>
+        <a href="https://blog.elegantwolf.org/">Blog</a>
         <a href="#contact">Contact</a>
       </div>
     </nav>
@@ -37,49 +39,118 @@
         <img class="avatar" src="https://avatars.githubusercontent.com/u/40517368?v=4&amp;s=600" width="340" height="340" alt="Jianan Cui's illustrated GitHub avatar" fetchpriority="high">
         <p class="profile-name">Jianan Cui</p>
         <p class="profile-role">Ph.D. Student</p>
-        <div class="profile-links"><a href="https://orcid.org/0000-0002-7685-8148">ORCID</a><span aria-hidden="true">/</span><a href="https://scholar.google.com/citations?user=p01eAP8AAAAJ&amp;hl=en">Scholar</a><span aria-hidden="true">/</span><a href="https://github.com/Elegantwolf">GitHub</a></div>
+        <div class="profile-links"><a href="https://orcid.org/0000-0002-7685-8148">ORCID</a><span aria-hidden="true">/</span><a href="https://scholar.google.com/citations?user=p01eAP8AAAAJ&amp;hl=en">Scholar</a><span aria-hidden="true">/</span><a href="files/jianan-cui-cv.pdf">CV (PDF)</a></div>
       </div>
       <div class="about-text">
         <h2 id="about-title">About Me</h2>
-        <p>I am a Ph.D. student in the Nishida Laboratory at <strong>Kyushu Institute of Technology</strong>, within the Graduate School of Life Science and Systems Engineering.</p>
-        <p>My research focuses on underwater robotics and navigation for autonomous underwater vehicles (AUVs). I am particularly interested in multi-IMU sensor fusion, visual odometry, and fault-tolerant navigation.</p>
-        <p>My recent work investigates a distributed multi-IMU framework with rigid-body kinematic constraints to mitigate short-to-mid-term navigation drift.</p>
-        <p class="about-blog">I also write on <a href="https://blog.elegantwolf.org/">my personal blog <span aria-hidden="true">↗</span></a>.</p>
+        <p>I am a Ph.D. student in the <strong>Nishida Laboratory</strong> at <strong>Kyushu Institute of Technology</strong>, advised by Yuya Nishida. I joined the Department of Life Science and Systems Engineering in October 2024 and expect to complete my doctorate in September 2027.</p>
+        <p>I work on low-cost autonomous underwater vehicle (AUV) navigation and SLAM without relying on acoustic navigation aids. My research connects rigid-body-constrained multi-IMU fusion, stereo visual odometry, underwater camera hardware, and embedded fault diagnosis.</p>
+        <p>Before my doctorate, I studied composite materials mechanics at Harbin University of Science and Technology and aircraft design and engineering at Dalian University of Technology. I also have experience in embedded software, robotics simulation, and AUV sea trials.</p>
+        <p class="about-blog"><a href="files/jianan-cui-cv.pdf">Download my CV (PDF)</a> or visit <a href="https://blog.elegantwolf.org/">my personal blog</a>.</p>
       </div>
     </section>
     <section class="section" id="research" aria-labelledby="research-title">
-      <h2 id="research-title">Research Interests</h2>
-      <p class="section-intro">My interests center on reliable navigation and state estimation for underwater robots.</p>
-      <div class="research-grid">
-        <article><span class="research-number" aria-hidden="true">01</span><h3>AUV Navigation</h3><p>Navigation and state estimation for autonomous underwater vehicles, with a focus on inertial drift and multi-IMU sensor fusion.</p></article>
-        <article><span class="research-number" aria-hidden="true">02</span><h3>Visual Odometry</h3><p>Visual motion estimation and its role in underwater robot navigation.</p></article>
-        <article><span class="research-number" aria-hidden="true">03</span><h3>Fault-Tolerant Navigation</h3><p>Reliable navigation through sensor redundancy and multi-sensor fusion.</p></article>
+      <h2 id="research-title">Research</h2>
+      <p class="section-intro">Navigation, perception, and onboard diagnosis for reliable underwater robots.</p>
+      <div class="research-projects">
+        <article class="research-project">
+          <h3>Distributed Multi-IMU &amp; Stereo-Visual Navigation</h3>
+          <p>I proposed and implemented a state estimator that combines spatially separated IMUs using rigid-body kinematic constraints. My current work integrates stereo visual odometry and evaluates robustness to visual outages and side-IMU faults in Stonefish simulations informed by laboratory pool-test data.</p>
+          <p class="project-reference">Related work: <a href="https://doi.org/10.1109/OCEANS66983.2026.11617025">OCEANS 2026 Sanya paper</a>; regular oral presentation accepted at Underwater Technology 2027.</p>
+        </article>
+        <article class="research-project">
+          <h3>Adjustable-Baseline Underwater Stereo Vision</h3>
+          <p>I am developing a split-housing underwater stereo camera system with a task-adjustable baseline of 0.5–1.0 m, together with its acquisition and processing software. The design targets longer-range depth estimation and 3D reconstruction beyond 5 m; prototype fabrication and preparations for underwater testing are underway.</p>
+          <p class="project-reference">Current stage: physical prototype development.</p>
+        </article>
+        <article class="research-project">
+          <h3>AUVJev: Embedded Fault Diagnosis</h3>
+          <p>I developed a lightweight local decision-model framework that ranks candidate fault causes from AUV telemetry. Offline evaluation uses real TUNA-SAND2 logs with injected, previously unseen faults. In CPU-only tests on a Raspberry Pi 5, a 0.8B-parameter model processed a 60-second telemetry window in approximately 7 seconds.</p>
+          <p class="project-reference">Conference paper accepted at ICAROB 2027; publication pending.</p>
+        </article>
       </div>
     </section>
     <section class="section" id="publications" aria-labelledby="publications-title">
-      <div class="section-heading"><h2 id="publications-title">Publications</h2><a class="small-link" href="https://scholar.google.com/citations?user=p01eAP8AAAAJ&amp;hl=en">Google Scholar <span aria-hidden="true">↗</span></a></div>
+      <div class="section-heading"><h2 id="publications-title">Publications &amp; Presentations</h2><a class="small-link" href="https://scholar.google.com/citations?user=p01eAP8AAAAJ&amp;hl=en">Google Scholar</a></div>
+      <h3 class="list-label">Published</h3>
       <ol class="publication-list">
         <li class="publication"><span class="publication-year">2026</span><div>
-          <h3><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=p01eAP8AAAAJ&amp;citation_for_view=p01eAP8AAAAJ:u-x6o8ySG0sC">Short-to-Mid-Term Drift Mitigation for AUV Navigation Using a Distributed Multi-IMU Framework with Rigid-Body Kinematic Constraints</a></h3>
+          <h3><a href="https://doi.org/10.1109/OCEANS66983.2026.11617025">Short-to-Mid-Term Drift Mitigation for AUV Navigation Using a Distributed Multi-IMU Framework with Rigid-Body Kinematic Constraints</a></h3>
           <p class="authors"><strong>J. Cui</strong>, Y. Nishida</p>
           <p class="venue"><cite>OCEANS 2026 Sanya</cite>, pp. 1–6.</p>
-          <a class="paper-link" href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=p01eAP8AAAAJ&amp;citation_for_view=p01eAP8AAAAJ:u-x6o8ySG0sC">Paper <span aria-hidden="true">↗</span></a>
+          <p class="publication-status">Oral presentation, May 2026</p>
+          <a class="paper-link" href="https://doi.org/10.1109/OCEANS66983.2026.11617025">Paper / DOI</a>
         </div></li>
         <li class="publication"><span class="publication-year">2023</span><div>
-          <h3><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=p01eAP8AAAAJ&amp;citation_for_view=p01eAP8AAAAJ:u5HHmVD_uO8C">Low-velocity impact and residual compression performance of carbon fiber reinforced composite stiffened plates</a></h3>
+          <h3><a href="https://doi.org/10.1007/s10443-023-10121-z">Low-Velocity Impact and Residual Compression Performance of Carbon Fiber Reinforced Composite Stiffened Plates</a></h3>
           <p class="authors"><strong>J. Cui</strong>, S. Yan, Y. Zhao, L. Jiang</p>
           <p class="venue"><cite>Applied Composite Materials</cite>, 30(4), pp. 1185–1206.</p>
-          <a class="paper-link" href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=p01eAP8AAAAJ&amp;citation_for_view=p01eAP8AAAAJ:u5HHmVD_uO8C">Paper <span aria-hidden="true">↗</span></a>
+          <a class="paper-link" href="https://doi.org/10.1007/s10443-023-10121-z">Paper / DOI</a>
         </div></li>
       </ol>
+      <h3 class="list-label accepted-label">Accepted Paper &amp; Presentation</h3>
+      <ol class="publication-list">
+        <li class="publication"><span class="publication-year">2027</span><div>
+          <h3>Distributed Triple-IMU AUV Navigation Framework under Stereo Visual Outages and Side-IMU Faults</h3>
+          <p class="authors"><strong>J. Cui</strong>, Y. Nishida</p>
+          <p class="venue"><cite>Underwater Technology 2027 (UT27)</cite></p>
+          <p class="publication-status">Accepted for a regular oral presentation</p>
+        </div></li>
+        <li class="publication"><span class="publication-year">2027</span><div>
+          <h3>AUVJev: Local Decision Models for Unseen AUV Fault Diagnosis on Embedded Hardware</h3>
+          <p class="authors"><strong>J. Cui</strong>, Y. Nishida</p>
+          <p class="venue"><cite>ICAROB 2027 (GS24)</cite></p>
+          <p class="publication-status">Conference paper accepted; publication pending</p>
+        </div></li>
+      </ol>
+    </section>
+    <section class="section" id="background" aria-labelledby="background-title">
+      <div class="section-heading"><h2 id="background-title">Background</h2><a class="small-link" href="files/jianan-cui-cv.pdf">Full CV (PDF)</a></div>
+      <article class="field-experience">
+        <div class="entry-heading"><h3>AUV Sea Trial, Hokkaido</h3><span class="entry-date">June 2025</span></div>
+        <p>I shared responsibility for a laboratory-built AUV during an underwater ecological survey, working with a postdoctoral colleague on pre-dive checks, waypoint planning, vehicle servicing, and post-dive data handling. I also restored an onboard Jetson Linux system in the field and built tools for underwater image processing and post-dive trajectory reconstruction.</p>
+      </article>
+      <div class="background-grid">
+        <div>
+          <h3 class="list-label">Education</h3>
+          <ol class="entry-list">
+            <li><p class="entry-date">October 2024 – present</p><h4>Kyushu Institute of Technology</h4><p>Ph.D. student, Life Science and Systems Engineering<br>Nishida Laboratory · Advisor: Yuya Nishida<br>Expected completion: September 2027</p></li>
+            <li><p class="entry-date">September 2021 – April 2024</p><h4>Harbin University of Science and Technology</h4><p>Master's degree in Mechanics<br>Research on impact damage in composite materials.</p></li>
+            <li><p class="entry-date">September 2016 – July 2020</p><h4>Dalian University of Technology</h4><p>Bachelor's degree in Aircraft Design and Engineering<br>Second bachelor's degree in English, 2017–2020.</p></li>
+          </ol>
+        </div>
+        <div>
+          <h3 class="list-label">Engineering Experience</h3>
+          <ol class="entry-list">
+            <li><p class="entry-date">December 2021 – April 2022</p><h4>Samsung Electronics, Beijing</h4><p>Embedded and ML research internship: fixed-point C implementations for wireless earphones and implementation of an LSTM-based breathing-monitoring prototype.</p></li>
+            <li><p class="entry-date">September – December 2021</p><h4>UAV Software Development, Harbin</h4><p>Migrated a UAV software stack from ROS 1 to ROS 2, helped set up simulation, and contributed to system design discussions with a Harbin Engineering University-affiliated team.</p></li>
+            <li><p class="entry-date">2018–2020</p><h4>Vehicle &amp; Aerospace Projects</h4><p>Designed and built a fixed-wing UAV in a national innovation project; contributed to Formula Student Electric aerodynamics and quadrotor development.</p></li>
+          </ol>
+        </div>
+      </div>
+      <div class="background-grid community-grid">
+        <div>
+          <h3 class="list-label">Selected Recognition</h3>
+          <ul class="compact-list">
+            <li>Sekihara Dalian International Students' Scholarship, 2026.</li>
+            <li>First-Class Academic Scholarship, Harbin University of Science and Technology, awarded twice.</li>
+            <li>Excellent completion rating, National Undergraduate Innovation Project, 2019.</li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="list-label">Mentoring &amp; Memberships</h3>
+          <p>Guided two international students in Python workflows and robotics simulation setup.</p>
+          <p>IEEE Graduate Student Member<br>IEEE Oceanic Engineering Society Member</p>
+        </div>
+      </div>
     </section>
     <section class="section contact" id="contact" aria-labelledby="contact-title">
       <h2 id="contact-title">Contact Me</h2>
       <p><a class="email" href="mailto:cui-jianan134@mail.kyutech.jp">cui-jianan134@mail.kyutech.jp</a></p>
       <p>Nishida Laboratory<br>Graduate School of Life Science and Systems Engineering<br>Kyushu Institute of Technology</p>
-      <div class="contact-links"><a href="https://orcid.org/0000-0002-7685-8148">ORCID</a><a href="https://scholar.google.com/citations?user=p01eAP8AAAAJ&amp;hl=en">Google Scholar</a><a href="https://github.com/Elegantwolf">GitHub</a><a href="https://blog.elegantwolf.org/">Blog</a></div>
+      <div class="contact-links"><a href="https://orcid.org/0000-0002-7685-8148">ORCID</a><a href="https://scholar.google.com/citations?user=p01eAP8AAAAJ&amp;hl=en">Google Scholar</a><a href="files/jianan-cui-cv.pdf">CV (PDF)</a><a href="https://blog.elegantwolf.org/">Blog</a></div>
     </section>
   </main>
-  <footer class="site-footer"><span>© 2026 Jianan Cui</span><a href="#home">Back to top ↑</a></footer>
+  <footer class="site-footer"><span>© 2026 Jianan Cui</span><a href="#home">Back to top</a></footer>
 </body>
 </html>
